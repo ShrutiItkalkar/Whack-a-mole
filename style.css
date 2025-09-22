@@ -1,0 +1,95 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Page container */
+body {
+  background: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main container */
+.container {
+  text-align: center;
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+  width: 350px;
+}
+
+/* Title */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Scoreboard */
+.scoreboard {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-weight: bold;
+  color: #444;
+}
+
+/* Game board */
+.game-board {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 25px;
+}
+
+/* Mole buttons */
+.mole {
+  width: 80px;
+  height: 80px;
+  background-color: #888;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.mole:hover {
+  background-color: #666;
+  transform: scale(1.05);
+}
+
+/* Active class (for future JS use) */
+.mole.active {
+  background-color: #4caf50; /* green */
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Control buttons */
+.control-btn {
+  padding: 10px 20px;
+  background-color: #2196f3;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.control-btn:hover {
+  background-color: #1976d2;
+}
